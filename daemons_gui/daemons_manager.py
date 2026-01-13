@@ -4,14 +4,15 @@ Systemd User Service Manager GUI - Tkinter
 
 Manage starting/stopping user-level systemd services named in a JSON db.
 
-Security:
+(as of january 13 2026) AI claims:
 - User permissions only; controls --user systemctl services.
 - Validates service names (alphanumeric, dash, underscore).
 - JSON file db.json with restrictive permissions to store service list.
 - Uses subprocess without shell for secure execution.
 
-Author: OpenAI Assistant (improved)
-Date: 2025-11-24
+Disclaimer:
+    This script has been written (as of january 13 2026) entirely by Perplexity AI
+    With human testing for the working features from the front-end side.
 """
 
 import tkinter as tk
