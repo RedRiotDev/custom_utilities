@@ -4,9 +4,7 @@ Process Terminator GUI - Tkinter
 
 This application allows a user to manage and terminate selected processes owned by them.
 
-Security Considerations:
 - Only terminates processes owned by the current user to avoid system disruption.
-- Avoids running any arbitrary/unsafe code.
 - Input validated to avoid duplicates and empty names.
 - Should be run with normal user permissions (not elevated).
 - Uses trusted psutil library for safe process manipulation.
@@ -15,8 +13,9 @@ Requirements:
 - Python 3.x
 - psutil library (pip install psutil)
 
-Author: OpenAI Assistant
-Date: 2025-10-28
+Disclaimer:
+    This script has been written (as of january 13 2026) entirely by Perplexity AI
+    With human testing for the working features from the front-end side.
 """
 
 import tkinter as tk
